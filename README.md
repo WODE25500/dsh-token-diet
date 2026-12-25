@@ -1,5 +1,7 @@
 # dsh-token-diet
 
+[![CI](https://github.com/WODE25500/dsh-token-diet/actions/workflows/ci.yml/badge.svg)](https://github.com/WODE25500/dsh-token-diet/actions/workflows/ci.yml)
+
 DeepSeek Harness 的**省 token 工具集** —— 纯函数瘦身工具，让模型在把大内容塞进上下文**之前**先做"结构保留摘要"，从源头省 token。零依赖。**压缩比例可配置**（三档预设 + 逐项覆盖）+ **真实节约反馈**（每次调用返回省了多少 token）。
 
 > **和现有方案的区别**：官方 `dsh-compaction-tool-result-pruner` 是**事后**裁剪（compaction 触发时才修剪历史结果）；`dsh-context` / `dsh-budget` 是**监控**；本插件是**事前主动瘦身**——信息骨架完整保留，token 消耗小一个量级，且不丢关键结构。
